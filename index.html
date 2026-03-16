@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample Deployment App</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 400px;
+            margin: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #24292e;
+        }
+
+        .env {
+            color: #2da44e;
+            font-weight: bold;
+        }
+
+        .commit {
+            color: #0969da;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>🚀 Deployment Test</h1>
+
+    <p>This page is deployed using GitHub.</p>
+
+    <p>Environment: <span class="env">production</span></p>
+
+    <p>Commit SHA:</p>
+    <p class="commit">TEST_COMMIT_SHA</p>
+
+    <p>Timestamp:</p>
+    <p id="time"></p>
+
+</div>
+
+<script>
+document.getElementById("time").innerText =
+    new Date().toLocaleString();
+</script>
+
+</body>
+</html>
